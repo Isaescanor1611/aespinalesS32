@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="aespinalesS32.Views.vDos"
+             Title="vDos">
+    
+    
+    
+    
+    <VerticalStackLayout>
+        <Label 
+            Style="{StaticResource labelGlobal}"
+     Text="VISTA DOS: LOGIN"    
+     VerticalOptions="Center" 
+     HorizontalOptions="Center" 
+     FontSize="20"/>
+
+        <!--objeto que recibe el Dato-->
+        <Label x:Name="lbldato1"
+               Style="{StaticResource labelGlobal}"
+               />
+
+        <Label x:Name="lbldato2"
+        TextColor="red"/>
+
+
+    </VerticalStackLayout>
+</ContentPage>
